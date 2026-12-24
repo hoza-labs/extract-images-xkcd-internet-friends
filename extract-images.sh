@@ -57,7 +57,6 @@ while IFS=$'\r\n' read -r line; do
     crop="${x} ${y} ${w} ${h}"
 
     # generate output filename based on crop parameters
-    output="${file%.png}-${crop}.png"
     printf -v output "%s/%s-%0*d-%0*d-%0*d-%0*d.png" \
         "$outdir" "${file%.png}" "$padding" "$x" "$padding" "$y" "$padding" "$w" "$padding" "$h"
 
